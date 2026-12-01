@@ -11,7 +11,7 @@ function Footer() {
           target="_blank"
           rel="noreferrer noopener"
         >
-          Brittany Chiang's Wesbite
+          Brittany Chiang&apos;s Website
         </a>.{" "}
          This website was
         designed in{" "}
