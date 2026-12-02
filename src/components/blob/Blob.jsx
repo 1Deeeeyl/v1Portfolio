@@ -47,8 +47,6 @@ const Blob = () => {
 
   return (
     <>
-      <div className="fixed w-full h-full top-0 left-0 z-[-1] backdrop-blur-lg"></div>
-
       <motion.div
         className="fixed top-0 left-0 pointer-events-none z-[-2] will-change-transform"
         style={{

@@ -4,7 +4,7 @@ import items from "../../json/project.json";
 
 // Image URLs are resolved at build time, so every screenshot is in the first
 // render instead of popping in after the page loads.
-const imagePaths = import.meta.glob("/src/assets/images/projects/*.png", {
+const imagePaths = import.meta.glob("/src/assets/images/projects/*.webp", {
   eager: true,
   import: "default",
 });

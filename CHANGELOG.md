@@ -3,6 +3,25 @@
 All notable changes to this portfolio are recorded here, newest first.
 Each entry lists what changed, which files were added, changed or removed, and how it was tested.
 
+## 2026-12-02 — Smooth 60fps scrolling on phones, 94% lighter images
+
+### Changed
+- **Project screenshots** resized to 1200px wide (the largest they're ever shown, on a high-resolution screen) and converted to WebP: 3,057 KB → 168 KB total. They load faster and are quicker to draw while scrolling.
+- **Removed blur effects that changed nothing visible** but cost the graphics chip work on every frame: the full-screen blur layer behind the page, and the "frosted glass" blur on the 11 tech cards and 6 project cards. Both sat on top of the plain background/glow, so blurring it made no difference (screenshots identical to within 6/255 on a single colour channel). The project-image overlay now blurs only while it's hovered (it was blurring while invisible). The frosted sticky section headers on phones are kept; they blur real text.
+
+### Files
+- Added: `src/assets/images/projects/apexglobal.webp`, `basictodo.webp`, `login.webp`, `onelab.webp`, `OtoFocus.webp`, `YelpCamp.webp`
+- Removed: `src/assets/images/projects/apexglobal.png`, `basictodo.png`, `login.png`, `onelab.png`, `OtoFocus.png`, `YelpCamp.png`
+- Changed: `src/json/project.json` (image names), `src/components/projects/Projects.jsx` (loads `.webp`), `src/components/blob/Blob.jsx`, `src/components/toolsUsed/ToolsUsed.jsx`, `src/components/projectCard/ProjectCard.jsx`, `CHANGELOG.md`
+
+### Testing
+Measured with Chrome's frame data (the same data DevTools uses), real GPU, 3 runs each, median.
+- Fast flick through the projects on a phone (CPU slowed 4×): frames showing blank, not-yet-drawn patches **43 → 2**; image decode time 272ms → 75ms; dropped frames 0.
+- At normal CPU speed: desktop scroll, cursor glow, card hovers and phone scroll all drop **0%** of frames.
+- Screenshots before vs after: identical at rest and on hover except inside the project screenshots (resizing; average difference under 1/255). Checked a project image side by side: same quality.
+- Site smoke test, tech-card hover test (11/11) and the 21 behaviour checks: all passed. Lint clean, build succeeds.
+- Considered and not done: Lenis smooth scrolling. It replaces the browser's own scrolling (which runs separately from the page's code) with JavaScript on the main thread, so any hiccup would stutter the scroll; phones and trackpads wouldn't benefit.
+
 ## 2026-12-02 — Motion polish (animation review)
 
 From a review of every animation against Emil Kowalski's design-engineering guidelines.
