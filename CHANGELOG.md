@@ -3,6 +3,41 @@
 All notable changes to this portfolio are recorded here, newest first.
 Each entry lists what changed, which files were added, changed or removed, and how it was tested.
 
+## 2026-12-02 — Motion polish (animation review)
+
+From a review of every animation against Emil Kowalski's design-engineering guidelines.
+
+### Changed
+- **Cursor glow is now smooth.** It was a 300px circle with a 300px CSS blur, re-blurred on every frame it moved: 29–52% of frames were late on a throttled (mid-range) CPU. It is now a gradient drawn once to match that blur, on its own GPU layer: 1–2% late frames. Looks the same (average pixel difference under 1/255).
+- **Respects "reduce motion".** For visitors whose device asks for less motion: the hand doesn't wave, the glow doesn't follow the cursor, scrolling jumps instead of gliding, and project images don't zoom. Colour hovers still work.
+- **Hover effects only on devices that can hover.** On phones, a tapped project image no longer stays zoomed under the "Live Demo" overlay, and tech cards no longer keep their coloured border after a tap.
+- **Nav indicator** grows with a transform instead of animating its width and letter-spacing, so it no longer re-lays out the page every frame. Looks the same at rest and on hover; the active label no longer widens its letter-spacing.
+- **Fixed:** the "EXPERIENCES" nav label always had wider letter-spacing than the other two (missing `group-hover:`). The three nav links are now one list, so they can't drift apart again.
+- **Easing and timing:** colour hovers use `ease` and only transition colours (was `transition-all ease-in-out` in 19 places). Moving things use a strong ease-out curve. Project image zoom 110% → 105% and 300ms → 250ms; overlay fade 300ms → 200ms; pointing finger 300ms → 200ms.
+- **Motion library** `motion` 11 → 14 (hardware-accelerated transforms), imported from `motion/react` (the code imported `framer-motion`, which wasn't in `package.json`).
+
+### Added
+- **Press feedback:** the Source Code button, Résumé link, email link, social icons and nav links shrink slightly (97%) while pressed.
+- **Waving hand** also waves when tapped or clicked (phones can't hover).
+- **Phone polish:** no grey flash when tapping links; the phone's browser bar matches the site's dark blue (`theme-color`).
+
+### Fixed (not animation)
+- Every project screenshot had the alt text "OtoFocus website image"; each now says "Screenshot of <project>".
+- Project screenshots loaded after the page rendered and popped in; they are now part of the first render.
+
+### Files
+- Changed: `tailwind.config.js`, `index.html`, `package.json`, `package-lock.json`, `src/index.css`, `src/container/Container.jsx`, `src/components/blob/Blob.jsx`, `src/components/header/Header.jsx`, `src/components/nav/Nav.jsx`, `src/components/links/Links.jsx`, `src/components/toolsUsed/ToolsUsed.jsx`, `src/components/projectCard/ProjectCard.jsx`, `src/components/projectCardElements/ProjectCardElements.jsx`, `src/components/projects/Projects.jsx`, `src/components/aboutMe/AboutMe.jsx`, `src/components/footer/Footer.jsx`, `CHANGELOG.md`
+- Added: none
+- Removed: none
+
+### Testing
+- `npm run lint` clean, `npm run build` succeeds, `npm audit` 0 vulnerabilities.
+- Site smoke test (desktop + mobile, production build and dev server): all passed. Tech-card hover test: 11/11.
+- Screenshots before vs after with the page at rest: mobile identical; desktop differs only in the nav labels' letter-spacing.
+- Frame pacing with the cursor moving (Chrome, CPU throttled 4×), 3 runs: 1–2% late frames (was 29–52%).
+- 21 behaviour checks, all passed: glow follows cursor; nav line/label positions match the old design at rest (15px, +23px) and on hover (75px, +83px); press feedback on button, Résumé and GitHub icon (scale 0.97); image zoom 1.05; images load with correct alt text; hand waves on press; with reduced motion the hand, glow, smooth scroll and image zoom are off while colour hovers still work; on a phone, card and overlay hovers don't stick after a tap; theme-color and transparent tap highlight present.
+- Still worth checking on a real phone: tap feel and the browser-bar colour.
+
 ## 2026-12-02 — Fix hover colours in "Technologies I Work With"
 
 ### Fixed

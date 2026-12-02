@@ -12,7 +12,7 @@ function AboutMe() {
       <section>
         <p className="font-sans font-normal leading-relaxed tracking-wider text-slate-300 mb-[25px]">
           I<span>&apos;</span>m a&nbsp;
-          <span className="font-bold hover:text-[#25DBFF] transition-all ease-in-out duration-200">
+          <span className="font-bold hover:text-[#25DBFF] transition-colors duration-200">
             former UI/UX designer turned front-end developer
           </span>
           . In my free time, I study back end development to expand my skill set
@@ -22,15 +22,15 @@ function AboutMe() {
 
         <p className="font-sans font-normal leading-relaxed tracking-wider text-slate-300 mb-[25px]">
           Away from the keyboard, I like to{" "}
-          <span className="font-bold hover:text-[#25DBFF] transition-all ease-in-out duration-200">
+          <span className="font-bold hover:text-[#25DBFF] transition-colors duration-200">
             sketch for fun
           </span>
           ,{" "}
-          <span className="font-bold hover:text-[#25DBFF] transition-all ease-in-out duration-200">
+          <span className="font-bold hover:text-[#25DBFF] transition-colors duration-200">
             tinker with my car
           </span>
           , or{" "}
-          <span className="font-bold hover:text-[#25DBFF] transition-all ease-in-out duration-200">
+          <span className="font-bold hover:text-[#25DBFF] transition-colors duration-200">
             head outside with my camera
           </span>{" "}
           to capture whatever catches my eye.
@@ -48,7 +48,7 @@ function AboutMe() {
             rel="noreferrer noopener"
             aria-label="Link to Node.JS"
           >
-            <span className="font-bold hover:text-[#25DBFF] transition-all ease-in-out duration-200">
+            <span className="font-bold hover:text-[#25DBFF] transition-colors duration-200">
               Node.js
             </span>
           </a>
@@ -59,7 +59,7 @@ function AboutMe() {
             rel="noreferrer noopener"
             aria-label="Link to Express.JS"
           >
-            <span className="font-bold hover:text-[#25DBFF] transition-all ease-in-out duration-200">
+            <span className="font-bold hover:text-[#25DBFF] transition-colors duration-200">
               Express.js
             </span>
           </a>
@@ -70,7 +70,7 @@ function AboutMe() {
             rel="noreferrer noopener"
             aria-label="Link to MongoDB"
           >
-            <span className="font-bold hover:text-[#25DBFF] transition-all ease-in-out duration-200">
+            <span className="font-bold hover:text-[#25DBFF] transition-colors duration-200">
               MongoDB
             </span>
           </a>

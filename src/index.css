@@ -41,6 +41,17 @@
 
 html {
   scroll-behavior: smooth;
+  /* No grey/blue flash when tapping links on phones; pressable elements
+     have their own :active feedback instead. */
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* Visitors who ask their device for less motion get instant jumps
+   instead of the smooth scroll. */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
 }
 
 /* 1. Use a more-intuitive box-sizing model */

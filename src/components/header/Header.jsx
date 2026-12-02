@@ -2,7 +2,7 @@
 import "./Header.css";
 import Nav from "../nav/Nav";
 import Links from "../links/Links";
-import { motion } from "framer-motion";
+import { motion } from "motion/react";
 import pin from "../../assets/images/emoji/pin.png";
 import mail from "../../assets/images/emoji/envelope.png";
 
@@ -21,6 +21,11 @@ function Header() {
             whileHover={{
               rotate: [0, 15, -15, 15, -15, 0],
             }}
+            // Tapping/clicking waves too (phones can't hover, and the
+            // pointer cursor promises it does something).
+            whileTap={{
+              rotate: [0, 15, -15, 15, -15, 0],
+            }}
             transition={{
               duration: 0.9,
               ease: "easeInOut",
@@ -37,7 +42,7 @@ function Header() {
 
         <a
           href="mailto:porciuncula.randale@gmail.com"
-          className="flex items-center font-sans font-medium tracking-wider underline decoration-slate-50 decoration-solid decoration-2 underline-offset-2"
+          className="flex items-center w-fit origin-left transition-transform duration-[160ms] ease-out-strong motion-safe:active:scale-[0.97] font-sans font-medium tracking-wider underline decoration-slate-50 decoration-solid decoration-2 underline-offset-2"
         >
           <img className="mr-1.5 size-5" src={mail} alt="Envelope Emoji" />
           porciuncula.randale@gmail.com

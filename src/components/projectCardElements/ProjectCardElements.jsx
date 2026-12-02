@@ -53,7 +53,7 @@ export const Supabase = () => (
 export const GitHubBtn = ({ sourceCode }) => (
   <div className="flex flex-row flex-wrap gap-x-2.5 gap-y-4 flex-e justify-end">
     <a
-      className="bg-black text-slate-50 px-[15px] py-[5px] rounded-md flex flex-row items-center gap-[10px]"
+      className="bg-black text-slate-50 px-[15px] py-[5px] rounded-md flex flex-row items-center gap-[10px] transition-transform duration-[160ms] ease-out-strong motion-safe:active:scale-[0.97]"
       href={sourceCode}
       target="_blank"
       rel="noreferrer noopener"
