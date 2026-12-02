@@ -3,15 +3,15 @@
 function Footer() {
   return (
     <footer>
-      <p className="font-sans font-light leading-relaxed tracking-wider text-slate-300 text-[13px]">
-        Inspired from 
+      <p className="font-sans font-normal leading-relaxed tracking-wider text-slate-300 text-[13px]">
+        Inspired by 
         {" "}<a
           href="https://brittanychiang.com/"
           className="font-bold hover:text-[#25DBFF] transition-colors duration-200"
           target="_blank"
           rel="noreferrer noopener"
         >
-          Brittany Chiang&apos;s Website
+          Brittany Chiang’s Website
         </a>.{" "}
          This website was
         designed in{" "}

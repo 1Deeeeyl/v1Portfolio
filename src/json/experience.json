@@ -1,8 +1,17 @@
 [
   {
+    "position": "Full-Stack Developer",
+    "company": "Elite Translations (Elite Worldgroup Inc.)",
+    "date": "March 2026 – Present",
+    "description": [
+      "Build and maintain internal web apps with Next.js, TypeScript, and Supabase (PostgreSQL), from real-time project boards and role-based access to the database schema behind them.",
+      "Develop AI-powered quality checks and workflow automations, like auto-generated documents and email notifications, that cut manual work for the team, taking each feature from plan to production."
+    ]
+  },
+  {
     "position": "Freelance UI/UX Designer and Front-End Developer",
     "company": "APEX GLOBAL",
-    "date": "May 2025 - November 2025",
+    "date": "May 2025 – November 2025",
     "description": [
       "Designed and delivered responsive, user-focused websites using Figma and Framer, complete with animations, interactions, and consistent visual systems.",
       "Worked closely with clients to understand goals, implement integrations like GoHighLevel, and launch polished, functional websites that supported their business objectives."
@@ -11,7 +20,7 @@
   {
     "position": "Freelance Multimedia Designer",
     "company": "iPhiTech",
-    "date": "July 2023 - November 2023",
+    "date": "July 2023 – November 2023",
     "description": [
       "Designed user-friendly websites and mobile app interfaces that aligned with clients’ brand identities.",
       "Created graphics, edited videos, and developed product mockups to help brands increase engagement and enhance their marketing efforts."
@@ -20,10 +29,10 @@
   {
     "position": "Internship",
     "company": "Accenture Technology Academy",
-    "date": "January 2023 - May 2023",
+    "date": "January 2023 – May 2023",
     "description": [
       "Designed the user interface for the \"CICT Capstone Evaluation System\" at Bulacan State University, improving usability for faculty and students during project evaluations.",
-      "Learned basic HTML, CSS, and JavaScript through Pluralsight courses, gaining foundational front end development skills to enhance UI design and front-end projects"
+      "Learned basic HTML, CSS, and JavaScript through Pluralsight courses, gaining foundational front end development skills to enhance UI design and front-end projects."
     ]
   }
 ]

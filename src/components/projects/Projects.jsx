@@ -1,4 +1,3 @@
-import { Element } from "react-scroll";
 import ProjectCard from "../projectCard/ProjectCard";
 import items from "../../json/project.json";
 
@@ -11,7 +10,7 @@ const imagePaths = import.meta.glob("/src/assets/images/projects/*.webp", {
 
 function Projects() {
   return (
-    <Element className="lg:scroll-mt-[100px]" id="projects">
+    <section className="lg:scroll-mt-[100px]" id="projects">
       <h2 className="sticky top-0 z-20 w-screen px-6 py-[25px] font-sans font-bold lg:mb-[25px] category -mx-6 backdrop-blur md:-mx-12 md:px-12 lg:static lg:top-auto lg:mx-auto lg:w-full lg:px-0 lg:py-0">
         Projects
       </h2>
@@ -34,7 +33,7 @@ function Projects() {
           );
         })}
       </ul>
-    </Element>
+    </section>
   );
 }
 

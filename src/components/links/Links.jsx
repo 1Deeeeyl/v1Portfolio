@@ -9,7 +9,6 @@ function Links() {
           href="/pdf/Porciuncula-Randale-Resume.pdf"
           target="_blank"
           rel="noreferrer noopener"
-          aria-label="Opens résumé."
           className="ml-2.5 origin-left transition-transform duration-[160ms] ease-out-strong motion-safe:active:scale-[0.97] underline decoration-slate-50 decoration-solid decoration-2 underline-offset-2 font-medium text-lg"
         >
           My Résumé

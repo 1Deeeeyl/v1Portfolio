@@ -1,23 +1,21 @@
 // import React from 'react'
 import Technologies from "../technologies/Technologies";
 import "./AboutMe.css";
-import { Element } from "react-scroll";
 function AboutMe() {
   return (
-    <Element id="about" className="lg:scroll-mt-[100px]">
+    <section id="about" className="lg:scroll-mt-[100px]">
       <h2 className="sticky top-0 z-20 w-screen px-6 py-[25px] font-sans font-bold  lg:mb-[25px] category -mx-6 backdrop-blur md:-mx-12 md:px-12  lg:static lg:top-auto lg:mx-auto lg:w-full lg:px-0 lg:py-0">
         About Me
       </h2>
 
-      <section>
+      <div>
         <p className="font-sans font-normal leading-relaxed tracking-wider text-slate-300 mb-[25px]">
-          I<span>&apos;</span>m a&nbsp;
+          I’m a&nbsp;
           <span className="font-bold hover:text-[#25DBFF] transition-colors duration-200">
-            former UI/UX designer turned front-end developer
+            former UI/UX designer turned full-stack developer
           </span>
-          . In my free time, I study back end development to expand my skill set
-          and work towards becoming a full-stack developer, capable of handling
-          end-to-end solutions.
+          . These days I build web apps end to end, from the interface down to
+          the database, and I still care most about how they look and feel.
         </p>
 
         <p className="font-sans font-normal leading-relaxed tracking-wider text-slate-300 mb-[25px]">
@@ -40,44 +38,8 @@ function AboutMe() {
           Technologies I Work With
         </h2>
         <Technologies />
-        <p className="font-sans text-[0.8rem] mt-3">
-          I am currently learning{" "}
-          <a
-            href="https://nodejs.org/en"
-            target="_blank"
-            rel="noreferrer noopener"
-            aria-label="Link to Node.JS"
-          >
-            <span className="font-bold hover:text-[#25DBFF] transition-colors duration-200">
-              Node.js
-            </span>
-          </a>
-          ,{" "}
-          <a
-            href="https://expressjs.com/"
-            target="_blank"
-            rel="noreferrer noopener"
-            aria-label="Link to Express.JS"
-          >
-            <span className="font-bold hover:text-[#25DBFF] transition-colors duration-200">
-              Express.js
-            </span>
-          </a>
-          , and{" "}
-          <a
-            href="https://www.mongodb.com/"
-            target="_blank"
-            rel="noreferrer noopener"
-            aria-label="Link to MongoDB"
-          >
-            <span className="font-bold hover:text-[#25DBFF] transition-colors duration-200">
-              MongoDB
-            </span>
-          </a>
-          .
-        </p>
-      </section>
-    </Element>
+      </div>
+    </section>
   );
 }
 

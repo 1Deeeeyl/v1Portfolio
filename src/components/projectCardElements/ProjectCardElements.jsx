@@ -10,12 +10,12 @@ export const Tailwind = () => (
   </span>
 );
 export const Monggo = () => (
-  <span className="bg-[#589636]/15 text-[#589636] px-[15px] py-[5px] rounded-full border border-[#589636]">
-    MonggoDB
+  <span className="bg-[#78AA5C]/15 text-[#78AA5C] px-[15px] py-[5px] rounded-full border border-[#78AA5C]">
+    MongoDB
   </span>
 );
 export const Node = () => (
-  <span className="bg-[#3c873a]/15 text-[#3c873a] px-[15px] py-[5px] rounded-full border border-[#3c873a]">
+  <span className="bg-[#75AA73]/15 text-[#75AA73] px-[15px] py-[5px] rounded-full border border-[#75AA73]">
     Node.js
   </span>
 );
@@ -25,17 +25,17 @@ export const Express = () => (
   </span>
 );
 export const Typescript = () => (
-  <span className="bg-[#1976d2]/15 text-[#1976d2] px-[15px] py-[5px] rounded-full border border-[#1976d2]">
-    Typescript
+  <span className="bg-[#63A2E0]/15 text-[#63A2E0] px-[15px] py-[5px] rounded-full border border-[#63A2E0]">
+    TypeScript
   </span>
 );
 export const React = () => (
-  <span className="bg-[#00d8ff]/15 text-[#00d8ff] px-[15px] py-[5px] rounded-full border border-[#00d8ff]">
+  <span className="bg-[#58C4DC]/15 text-[#58C4DC] px-[15px] py-[5px] rounded-full border border-[#58C4DC]">
     React
   </span>
 );
 export const Vite = () => (
-  <span className="bg-[#9575CD]/15 text-[#9575CD] px-[15px] py-[5px] rounded-full border border-[#9575CD]">
+  <span className="bg-[#AA91D7]/15 text-[#AA91D7] px-[15px] py-[5px] rounded-full border border-[#AA91D7]">
     Vite
   </span>
 );
@@ -45,19 +45,19 @@ export const Framer = () => (
   </span>
 );
 export const Supabase = () => (
-  <span className="bg-[#42D388]/15 text-[#42D388] px-[15px] py-[5px] rounded-full border border-[#42D388]">
+  <span className="bg-[#3ECF8E]/15 text-[#3ECF8E] px-[15px] py-[5px] rounded-full border border-[#3ECF8E]">
     Supabase
   </span>
 );
 
-export const GitHubBtn = ({ sourceCode }) => (
+export const GitHubBtn = ({ sourceCode, title }) => (
   <div className="flex flex-row flex-wrap gap-x-2.5 gap-y-4 flex-e justify-end">
     <a
       className="bg-black text-slate-50 px-[15px] py-[5px] rounded-md flex flex-row items-center gap-[10px] transition-transform duration-[160ms] ease-out-strong motion-safe:active:scale-[0.97]"
       href={sourceCode}
       target="_blank"
       rel="noreferrer noopener"
-      aria-label="Opens Source Code."
+      aria-label={`Source Code for ${title}`}
     >
       <svg
         xmlns="http://www.w3.org/2000/svg"

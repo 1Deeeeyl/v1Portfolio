@@ -7,10 +7,10 @@ function ToolsUsed({ title, description, logo, accent }) {
         className={`flex items-center gap-4 px-5 py-4 border bg-slate-500/10 rounded-xl border-slate-600 hover:bg-slate-500/20 transition-[color,background-color,border-color,box-shadow] duration-200 ${accent}`}
       >
         
-        <img src={logo} type="" className="flex-none size-12"></img>
+        <img src={logo} alt="" className="flex-none size-12" />
         <div className="flex flex-col ">
           <h3 className="text-xl font-bold">{title}</h3>
-          <span className="font-light">{description}</span>
+          <span className="font-normal">{description}</span>
         </div>
       </div>
     </li>

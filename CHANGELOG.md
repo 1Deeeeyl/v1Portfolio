@@ -3,6 +3,57 @@
 All notable changes to this portfolio are recorded here, newest first.
 Each entry lists what changed, which files were added, changed or removed, and how it was tested.
 
+## 2026-12-02 — Interface review fixes (accessibility, contrast, copy)
+
+From a full interface review (accessibility, layout, writing, typography, colour, UI, motion).
+
+### Fixed
+- **Nav links work with the keyboard.** They were `react-scroll` links with no `href`, so Tab skipped them. They are now real links (`#about`, `#experience`, `#projects`): reachable by Tab, openable in a new tab, and they still scroll smoothly and land 100px from the top. The highlighted section is tracked with an IntersectionObserver instead of a scroll listener. The `react-scroll` dependency is removed.
+- **Waving hand** no longer becomes an empty, unnamed Tab stop (a side effect of tap-to-wave); it's decorative and hidden from keyboard and screen readers.
+- **Readable contrast** (WCAG 4.5:1): inactive nav labels slate-500 → slate-400 (3.7 → 6.9:1); project tags lightened within their own hue: TypeScript #1976d2 → #63A2E0, Vite #9575CD → #AA91D7, MongoDB #589636 → #78AA5C, Node.js #3c873a → #75AA73 (all now ≥ 4.6:1).
+- **"Source Code Only" project images** linked to expired demo apps; they now open the GitHub repo. Each project link now has an accurate, unique name for screen readers ("Live Demo: OtoFocus", "Source Code for OtoFocus") instead of "Opens Live Demo" on every card.
+- **Images:** the 11 tech logos had no alt text (screen readers read out the file data); they're now marked decorative, as are the pin and envelope emoji.
+- **Résumé link** is announced by its visible text, "My Résumé" (was "Opens résumé.").
+- **Text weight:** tech card descriptions and the footer used weight 200 at 13–16px; now 400 so they stay legible.
+- **Offline Framer projects:** the Apex Global (`goapexglobal.com`, Framer "Site Not Found") and One Lab (`onelabagency.com`, domain no longer exists) demos are offline and have no code repo. Both cards stay as portfolio pieces, end with "(Site no longer live)", and their screenshot is no longer a link. They also pointed to the Basic To-Do repo by mistake as their source code; cleared. Relinking them is a pending task (`plan-2026-12-02-framer-sites.md` in the workspace).
+- **Project links now follow one rule:** a live demo opens the demo; an expired demo opens its GitHub code; neither means the screenshot isn't a link. All 9 remaining links checked and loading.
+
+### Changed (copy)
+- One Lab description reworded so it doesn't read as APEX Global's own site: "A sample agency website I built in Framer for APEX Global, showing their clients the kind of animated, responsive sites the agency can deliver."
+- "MonggoDB" → "MongoDB", "Typescript" → "TypeScript" on project tags.
+- React and Supabase tags use the same colours as their logos in Technologies (#58C4DC, #3ECF8E).
+- Footer "Inspired from" → "Inspired by"; curly apostrophes in "I’m" and "Chiang’s"; date ranges use an en dash (May 2025 – November 2025); consistent "(Supabase project expired)"; missing full stop on the last internship bullet.
+
+### Files
+- Changed: `package.json`, `package-lock.json` (removed `react-scroll`), `src/components/nav/Nav.jsx`, `src/components/aboutMe/AboutMe.jsx`, `src/components/experience/Experience.jsx`, `src/components/projects/Projects.jsx`, `src/components/header/Header.jsx`, `src/components/links/Links.jsx`, `src/components/toolsUsed/ToolsUsed.jsx`, `src/components/footer/Footer.jsx`, `src/components/projectCard/ProjectCard.jsx`, `src/components/projectCardElements/ProjectCardElements.jsx`, `src/json/experience.json`, `src/json/project.json`, `CHANGELOG.md`
+- Added: none
+- Removed: none
+
+### Testing
+- Interface audit in Chrome: keyboard Tab walk reaches all 25 controls in order with a visible focus ring and an accurate name; 0 text contrast failures (every text node measured against its rendered background); 0 images without alt; no thin text under 18px; no horizontal scrolling at 320, 375, 720 (= 200% zoom), 768, 900 or 1024px.
+- Nav: correct section highlighted on load and while scrolling to each section; keyboard Enter on a nav link jumps to its section (100px from the top); with reduced motion the jump is instant.
+- Site smoke test, the 21 behaviour checks and the tech-card hover test (11/11): all passed. Lint clean, build succeeds. Frame pacing unchanged (0% dropped on scroll).
+
+## 2026-12-02 — Content: current role, About Me, title
+
+### Changed
+- **Experience:** added the current role at the top: Full-Stack Developer @ Elite Translations (Elite Worldgroup Inc.), March 2026 - Present, with two bullets (internal web apps with Next.js, TypeScript and Supabase; AI-powered quality checks and workflow automations).
+- **About Me:** first paragraph now reads "former UI/UX designer turned full-stack developer" and describes building web apps end to end. The hobbies paragraph is unchanged.
+- **Header title:** "Front-End Developer" → "Full-Stack Developer", to match the current role.
+
+### Removed
+- The "I am currently learning Node.js, Express.js, and MongoDB." line under Technologies I Work With.
+
+### Files
+- Changed: `src/json/experience.json`, `src/components/aboutMe/AboutMe.jsx`, `src/components/header/Header.jsx`, `CHANGELOG.md`
+- Added: none
+- Removed: none
+
+### Testing
+- `npm run lint` clean, `npm run build` succeeds.
+- Site smoke test and the 21 behaviour checks: all passed.
+- Checked the new Experience entry and About Me paragraph on desktop and phone: they render cleanly, and the long company name wraps neatly.
+
 ## 2026-12-02 — Smooth 60fps scrolling on phones, 94% lighter images
 
 ### Changed
