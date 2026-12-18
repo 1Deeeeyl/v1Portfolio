@@ -3,6 +3,33 @@
 All notable changes to this portfolio are recorded here, newest first.
 Each entry lists what changed, which files were added, changed or removed, and how it was tested.
 
+## 2026-12-18 — Résumé and site brought into line
+
+Follow-up to the entry below: the differences found between the site and the résumé are now settled, except LinkedIn.
+
+### Changed (résumé PDF)
+- **APEX GLOBAL added:** Freelance UI/UX Designer and Front-End Developer, May 2025 – November 2025, with two bullets (responsive client websites in Figma and Framer; working with clients, GoHighLevel integration, launching each site). It sits between Elite Worldgroup and iPhiTech.
+- **iPhiTech start date:** August 2023 → July 2023.
+- **AI quality-check bullet reworded:** "Created a quality-assurance workspace with an in-browser PDF viewer, review marks, and document search, and integrated a teammate’s AI quality-check agent into it after a security audit."
+- The résumé had no editable source (it was a PDF printed from a web page that no longer exists), so it was rebuilt as `resume/resume.html` in the workspace, outside this repo, and printed to PDF. Same fonts, sizes and layout; line spacing is a hair tighter (1.25 → 1.23) so the extra role still fits on one page. All other wording is unchanged.
+
+### Changed (site)
+- **iPhiTech** now reads "iPhiTech IT and Digital Solutions" (date stays July 2023 – November 2023).
+- **Accenture role** reads "Intern" (was "Internship"), so the heading says "Intern @ Accenture Technology Academy".
+- **Elite Worldgroup, second bullet:** "Develop AI-powered quality checks and workflow automations…" → "Integrated a teammate’s AI quality-check agent after a security audit, and built workflow automations, like auto-generated documents and email notifications, that cut manual work for the team, taking each feature from plan to production." The site and the résumé now make the same claim.
+
+### Still open
+- **LinkedIn:** the site links to `linkedin.com/in/randale-p`, the résumé prints `linkedin.com/in/r-porciuncula`. Neither could be confirmed: LinkedIn shows a sign-in page for every profile address to a signed-out browser, and a web search found neither. Both are unchanged.
+
+### Files
+- Changed: `public/pdf/Porciuncula-Randale-Resume.pdf` (rebuilt résumé), `src/json/experience.json`, `CHANGELOG.md`
+- Added: none in this repo (`resume/resume.html` and `resume/Porciuncula-Randale-Resume-2026.pdf` are in the workspace folder beside it)
+- Removed: none
+
+### Testing
+- Résumé: one page; text compared sentence by sentence with the previous PDF, and only the three edits above differ; all six links (email, LinkedIn, GitHub, portfolio ×2, OtoFocus) still present; preview checked by eye against the original.
+- Site: lint clean, build succeeds; the built page shows the new company name, role title and bullet, and the built résumé file is byte-for-byte the rebuilt PDF.
+
 ## 2026-12-18 — New résumé (2026) and company name
 
 ### Changed
