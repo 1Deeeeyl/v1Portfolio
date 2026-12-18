@@ -5,7 +5,7 @@ Each entry lists what changed, which files were added, changed or removed, and h
 
 ## 2026-12-18 — Résumé and site brought into line
 
-Follow-up to the entry below: the differences found between the site and the résumé are now settled, except LinkedIn.
+Follow-up to the entry below: the differences found between the site and the résumé are now settled.
 
 ### Changed (résumé PDF)
 - **APEX GLOBAL added:** Freelance UI/UX Designer and Front-End Developer, May 2025 – November 2025, with two bullets (responsive client websites in Figma and Framer; working with clients, GoHighLevel integration, launching each site). It sits between Elite Worldgroup and iPhiTech.
@@ -18,8 +18,8 @@ Follow-up to the entry below: the differences found between the site and the ré
 - **Accenture role** reads "Intern" (was "Internship"), so the heading says "Intern @ Accenture Technology Academy".
 - **Elite Worldgroup, second bullet:** "Develop AI-powered quality checks and workflow automations…" → "Integrated a teammate’s AI quality-check agent after a security audit, and built workflow automations, like auto-generated documents and email notifications, that cut manual work for the team, taking each feature from plan to production." The site and the résumé now make the same claim.
 
-### Still open
-- **LinkedIn:** the site links to `linkedin.com/in/randale-p`, the résumé prints `linkedin.com/in/r-porciuncula`. Neither could be confirmed: LinkedIn shows a sign-in page for every profile address to a signed-out browser, and a web search found neither. Both are unchanged.
+### LinkedIn (settled in a second push the same day)
+- The correct profile is `linkedin.com/in/randale-p`, confirmed by the owner. The site already linked to it. The résumé printed `linkedin.com/in/r-porciuncula`; its link and printed text now use `randale-p`.
 
 ### Files
 - Changed: `public/pdf/Porciuncula-Randale-Resume.pdf` (rebuilt résumé), `src/json/experience.json`, `CHANGELOG.md`
@@ -27,7 +27,7 @@ Follow-up to the entry below: the differences found between the site and the ré
 - Removed: none
 
 ### Testing
-- Résumé: one page; text compared sentence by sentence with the previous PDF, and only the three edits above differ; all six links (email, LinkedIn, GitHub, portfolio ×2, OtoFocus) still present; preview checked by eye against the original.
+- Résumé: one page; text compared sentence by sentence with the previous PDF, and only the edits above differ; all six links (email, LinkedIn, GitHub, portfolio ×2, OtoFocus) still present, with LinkedIn pointing to `randale-p`; preview checked by eye against the original.
 - Site: lint clean, build succeeds; the built page shows the new company name, role title and bullet, and the built résumé file is byte-for-byte the rebuilt PDF.
 
 ## 2026-12-18 — New résumé (2026) and company name
