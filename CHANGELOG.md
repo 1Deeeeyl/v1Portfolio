@@ -3,6 +3,30 @@
 All notable changes to this portfolio are recorded here, newest first.
 Each entry lists what changed, which files were added, changed or removed, and how it was tested.
 
+## 2026-12-18 — New résumé (2026) and company name
+
+### Changed
+- **Résumé:** "My Résumé" now opens the 2026 résumé (Full-Stack Developer at Elite Worldgroup, with the Memo work, updated skills and projects). The link address is unchanged (`/pdf/Porciuncula-Randale-Resume.pdf`), so links already shared keep working.
+- **Experience:** the current role's company now reads "Elite Worldgroup" (was "Elite Translations (Elite Worldgroup Inc.)"), matching the résumé.
+
+### Checked, not changed
+The site was compared against the new résumé. These differ and were left as they are, pending a decision:
+- LinkedIn: the site links to `linkedin.com/in/randale-p`; the résumé prints `linkedin.com/in/r-porciuncula`.
+- iPhiTech: the site says "iPhiTech", July 2023 – November 2023; the résumé says "iPhiTech IT and Digital Solutions", August 2023 – November 2023.
+- Accenture role title: "Internship" on the site, "Intern" on the résumé.
+- The APEX GLOBAL freelance role (May 2025 – November 2025) is on the site but not on the résumé.
+- The site says "Develop AI-powered quality checks"; the résumé says a coworker's AI quality-check agent was integrated.
+
+### Files
+- Changed: `public/pdf/Porciuncula-Randale-Resume.pdf` (replaced with the 2026 résumé), `src/json/experience.json`, `CHANGELOG.md`
+- Added: none
+- Removed: none
+
+### Testing
+- Lint clean, build succeeds.
+- The built site's résumé file is byte-for-byte the new PDF, and the built page shows "Elite Worldgroup" with no leftover "Elite Translations".
+- Links printed on the résumé checked: the portfolio, OtoFocus and GitHub load. LinkedIn refuses automated checks, so neither profile address could be confirmed.
+
 ## 2026-12-02 — Interface review fixes (accessibility, contrast, copy)
 
 From a full interface review (accessibility, layout, writing, typography, colour, UI, motion).
