@@ -3,6 +3,21 @@
 All notable changes to this portfolio are recorded here, newest first.
 Each entry lists what changed, which files were added, changed or removed, and how it was tested.
 
+## 2026-12-22 — Accenture role title
+
+### Changed
+- **Site:** the Accenture heading reads "Internship Trainee @ Accenture Technology Academy" (was "Intern @ Accenture Technology Academy"). Dates and bullets are unchanged.
+- **Résumé PDF:** the role line under Accenture Technology Academy reads "Internship Trainee" (was "Intern"). Nothing else changed.
+
+### Files
+- Changed: `src/json/experience.json`, `public/pdf/Porciuncula-Randale-Resume.pdf`, `CHANGELOG.md`
+- Added: none
+- Removed: none
+
+### Testing
+- Lint clean, build succeeds; the built résumé file is byte-for-byte the new PDF.
+- Résumé: one page, all six links still present; compared with the previous PDF, only the role title differs.
+
 ## 2026-12-22 — Role timeline at Elite Worldgroup and APEX GLOBAL
 
 Both jobs began in a design role and moved to a development role part-way through. The site and the résumé now show that, with a date range for each role.
