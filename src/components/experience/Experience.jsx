@@ -17,6 +17,7 @@ function Experience() {
               position={item.position}
               company={item.company}
               date={item.date}
+              previousRoles={item.previousRoles}
               description={item.description}
             />
           );

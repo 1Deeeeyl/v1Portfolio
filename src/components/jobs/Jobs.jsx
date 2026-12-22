@@ -1,6 +1,6 @@
 // import React from 'react'
 
-function Jobs({ position, company, date, description }) {
+function Jobs({ position, company, date, previousRoles = [], description }) {
   return (
     <li className="">
       <div className="">
@@ -9,6 +9,12 @@ function Jobs({ position, company, date, description }) {
           <span className="font-sans font-bold text-[#25DBFF]">{company}</span>
         </h3>
         <p className="text-slate-300 mb-2.5">{date}</p>
+        {previousRoles.map((role) => (
+          <p className="text-slate-300 mb-2.5" key={role.position}>
+            Previously <span className="font-medium">{role.position}</span>,{" "}
+            {role.date}
+          </p>
+        ))}
       </div>
       <ul className="flex flex-col gap-[15px]">
         {description.map((bullet,index)=>{

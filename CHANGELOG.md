@@ -3,6 +3,31 @@
 All notable changes to this portfolio are recorded here, newest first.
 Each entry lists what changed, which files were added, changed or removed, and how it was tested.
 
+## 2026-12-22 — Role timeline at Elite Worldgroup and APEX GLOBAL
+
+Both jobs began in a design role and moved to a development role part-way through. The site and the résumé now show that, with a date range for each role.
+
+### Changed (site)
+- **Elite Worldgroup:** the heading stays "Full-Stack Developer @ Elite Worldgroup", now dated August 2026 – Present, with a new line under it: "Previously UI/UX Designer, March 2026 – August 2026". (It read March 2026 – Present.)
+- **APEX GLOBAL:** "Freelance UI/UX Designer and Front-End Developer" is now dated September 2025 – November 2025, with "Previously Freelance UI/UX Designer, May 2025 – September 2025" under it. (It read May 2025 – November 2025.)
+- The bullets under both jobs are unchanged.
+- An experience entry can now list earlier roles at the same company (`previousRoles` in `experience.json`); entries without it look the same as before.
+
+### Changed (résumé PDF)
+- **Elite Worldgroup** (March 2026 – Present) lists two role lines, each with its dates: Full-Stack Developer, August 2026 – Present, and UI/UX Designer, March 2026 – August 2026.
+- **APEX GLOBAL** (May 2025 – November 2025) lists Freelance UI/UX Designer and Front-End Developer, September 2025 – November 2025, and Freelance UI/UX Designer, May 2025 – September 2025.
+- To keep the two extra lines on one page, line spacing went from 1.23 to 1.2 and the top and bottom page margins from 36pt/32pt to 34pt/28pt. No wording changed.
+
+### Files
+- Changed: `src/json/experience.json`, `src/components/jobs/Jobs.jsx`, `src/components/experience/Experience.jsx`, `public/pdf/Porciuncula-Randale-Resume.pdf`, `CHANGELOG.md`
+- Added: none
+- Removed: none
+
+### Testing
+- Lint clean, build succeeds; the built résumé file is byte-for-byte the new PDF.
+- Résumé: one page, all six links still present, preview checked by eye.
+- Site: the Experience section checked by eye in the built site at desktop width (1280px) and phone width (390px); the new line wraps cleanly on the phone and the other two jobs are unchanged.
+
 ## 2026-12-18 — Résumé and site brought into line
 
 Follow-up to the entry below: the differences found between the site and the résumé are now settled.
